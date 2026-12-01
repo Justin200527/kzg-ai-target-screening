@@ -1,0 +1,40 @@
+compound,encoder,identical_array,l2_difference,cosine
+Rotundine,ecfp4,True,0.0,0.9999999999999998
+Timosaponin A1,ecfp4,True,0.0,0.9999999999999998
+"(1R,2R,4S,7S,8S,12R)-7-(3-furyl)-1,8,12,17,17-pentamethyl-3,6,16-trioxapentacyclo[9.9.0.02,4.02,8.012,18]icos-13-ene-5,15,20-trione",ecfp4,True,0.0,1.0
+6-(hydroxymethyl)pyridin-3-ol,ecfp4,True,0.0,0.9999999999999998
+"(5S,5aR,8aR,9R)-5-hydroxy-9-(4-hydroxy-3,5-dimethoxyphenyl)-5a,6,8a,9-tetrahydro-5H-[2]benzofuro[5,6-f][1,3]benzodioxol-8-one",ecfp4,True,0.0,1.0
+Naringenin,ecfp4,True,0.0,1.0
+Benzoyloxypaeoniflorin,ecfp4,True,0.0,1.0
+"(4-hydroxyphenyl)-(2,4,6-trihydroxyphenyl)methanone",ecfp4,True,0.0,1.0
+"(2R,3R,4S,5R,6R)-2-(hydroxymethyl)-6-[[(2R,3S,4S,5R,6S)-3,4,5-trihydroxy-6-[[(1S,2S,4S,5S,6R,10S)-5-hydroxy-2-(hydroxymethyl)-3,9-dioxatricyclo[4.4.0.02,4]dec-7-en-10-yl]oxy]tetrahydropyran-2-yl]methoxy]tetrahydropyran-3,4,5-triol",ecfp4,True,0.0,1.0
+Maltotriose,ecfp4,True,0.0,0.9999999999999999
+Rutin,ecfp4,True,0.0,1.0000000000000002
+Esculetin,ecfp4,True,0.0,1.0000000000000002
+Hyperoside,ecfp4,True,0.0,1.0
+Rotundine,molformer,False,4.820232835729505e-07,0.999999999999889
+Timosaponin A1,molformer,False,4.472323329023811e-07,0.9999999999999006
+"(1R,2R,4S,7S,8S,12R)-7-(3-furyl)-1,8,12,17,17-pentamethyl-3,6,16-trioxapentacyclo[9.9.0.02,4.02,8.012,18]icos-13-ene-5,15,20-trione",molformer,False,5.166648725675821e-07,0.9999999999998671
+6-(hydroxymethyl)pyridin-3-ol,molformer,False,7.501964183566531e-07,0.9999999999997218
+"(5S,5aR,8aR,9R)-5-hydroxy-9-(4-hydroxy-3,5-dimethoxyphenyl)-5a,6,8a,9-tetrahydro-5H-[2]benzofuro[5,6-f][1,3]benzodioxol-8-one",molformer,False,6.043842081668702e-07,0.9999999999998175
+Naringenin,molformer,False,5.805270449662043e-07,0.9999999999998347
+Benzoyloxypaeoniflorin,molformer,False,4.6651785316686625e-07,0.9999999999998939
+"(4-hydroxyphenyl)-(2,4,6-trihydroxyphenyl)methanone",molformer,False,6.215479005768214e-07,0.9999999999998099
+"(2R,3R,4S,5R,6R)-2-(hydroxymethyl)-6-[[(2R,3S,4S,5R,6S)-3,4,5-trihydroxy-6-[[(1S,2S,4S,5S,6R,10S)-5-hydroxy-2-(hydroxymethyl)-3,9-dioxatricyclo[4.4.0.02,4]dec-7-en-10-yl]oxy]tetrahydropyran-2-yl]methoxy]tetrahydropyran-3,4,5-triol",molformer,False,4.997444080534679e-07,0.9999999999998754
+Maltotriose,molformer,False,5.366908425063972e-07,0.9999999999998609
+Rutin,molformer,False,5.797474292863616e-07,0.9999999999998335
+Esculetin,molformer,False,5.533191268054598e-07,0.9999999999998475
+Hyperoside,molformer,False,6.639886463583159e-07,0.999999999999784
+Rotundine,unimol,False,1.3119298934935754e-06,0.9999999999991429
+Timosaponin A1,unimol,False,1.173857288093095e-06,0.9999999999993125
+"(1R,2R,4S,7S,8S,12R)-7-(3-furyl)-1,8,12,17,17-pentamethyl-3,6,16-trioxapentacyclo[9.9.0.02,4.02,8.012,18]icos-13-ene-5,15,20-trione",unimol,False,9.60728590353475e-07,0.9999999999995414
+6-(hydroxymethyl)pyridin-3-ol,unimol,False,1.0411992714380485e-06,0.9999999999994578
+"(5S,5aR,8aR,9R)-5-hydroxy-9-(4-hydroxy-3,5-dimethoxyphenyl)-5a,6,8a,9-tetrahydro-5H-[2]benzofuro[5,6-f][1,3]benzodioxol-8-one",unimol,False,1.0324517019332282e-06,0.9999999999994671
+Naringenin,unimol,False,9.675026688320904e-07,0.9999999999995322
+Benzoyloxypaeoniflorin,unimol,False,1.0415388013946978e-06,0.9999999999994622
+"(4-hydroxyphenyl)-(2,4,6-trihydroxyphenyl)methanone",unimol,False,1.0202447409951005e-06,0.9999999999994796
+"(2R,3R,4S,5R,6R)-2-(hydroxymethyl)-6-[[(2R,3S,4S,5R,6S)-3,4,5-trihydroxy-6-[[(1S,2S,4S,5S,6R,10S)-5-hydroxy-2-(hydroxymethyl)-3,9-dioxatricyclo[4.4.0.02,4]dec-7-en-10-yl]oxy]tetrahydropyran-2-yl]methoxy]tetrahydropyran-3,4,5-triol",unimol,False,1.1240557294053508e-06,0.9999999999993683
+Maltotriose,unimol,False,3.7347167649597716e-06,0.9999999999930262
+Rutin,unimol,False,1.0720366874389209e-06,0.9999999999994272
+Esculetin,unimol,False,8.830510354651717e-07,0.9999999999996105
+Hyperoside,unimol,False,1.1276561042078719e-06,0.9999999999993663

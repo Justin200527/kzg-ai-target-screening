@@ -1,0 +1,14 @@
+{
+  "KEGG_2026": {
+    "sha256": "ff014e36320a8e4e09962f81ee7a720fb0001d3c349d021c118766b69fd78139",
+    "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=KEGG_2026"
+  },
+  "GO_Biological_Process_2026": {
+    "sha256": "93de35589130a5f4f1571764ec86e209d0f46d53d0ebdf5de5c7d869dd7046da",
+    "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Biological_Process_2026"
+  },
+  "Reactome_Pathways_2024": {
+    "sha256": "1a7c43cb503d9db23494605169614a7b1741ef8f208c37295e834d1f92b34181",
+    "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=Reactome_Pathways_2024"
+  }
+}

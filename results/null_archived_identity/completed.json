@@ -1,0 +1,8 @@
+{
+  "stages": [
+    "nulls"
+  ],
+  "batch": 80,
+  "seed": 42,
+  "null_identity_policy": "archived-row"
+}

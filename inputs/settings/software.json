@@ -1,0 +1,18 @@
+{
+  "analysis_python": "3.11.15",
+  "analysis_packages": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "torch": "2.11.0+cu128",
+    "rdkit": "2026.3.1"
+  },
+  "molformer_hf_commit": "7b12d946c181a37f6012b9dc3b002275de070314",
+  "molformer_weights_sha256": "0795977fe7192c4acdaf052f0e8464af57bc4bb59211271c5e61aaba2637b9c6",
+  "transformers_for_encoding": "4.40.2",
+  "unimol_tools_for_encoding": "0.1.5",
+  "unimol_weights": {
+    "mol.dict.txt": "94135cb9a9198f988de684cb61e2c372882a3bd59b8320effbae704c38057127",
+    "mol_pre_all_h_220816.pt": "7f5f14bb28bf479a0b8f38ebab4bb9d7ae867383f14c4d694d056500fa3446a7"
+  }
+}

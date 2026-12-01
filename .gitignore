@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+/work/
+/reproduction/
+/KZG-v1.0-*.zip
+/inputs/embeddings/
+/inputs/chembl36_active_compounds.csv
+/inputs/herb_ordered.csv
+/inputs/np_scores.csv
+/inputs/reference_keys.csv
