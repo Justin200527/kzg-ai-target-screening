@@ -1,0 +1,203 @@
+{
+  "ER_IRE1a_sensor": [
+    "ERN1",
+    "ERN2"
+  ],
+  "ER_IRE1a_substrate": [
+    "XBP1"
+  ],
+  "ER_IRE1a_kinase_cascade": [
+    "MAP3K5",
+    "MAPK10",
+    "MAPK8",
+    "MAPK9",
+    "TRAF2"
+  ],
+  "ER_IRE1a_full_arm": [
+    "ERN1",
+    "ERN2",
+    "MAP3K5",
+    "MAPK10",
+    "MAPK8",
+    "MAPK9",
+    "TRAF2",
+    "XBP1"
+  ],
+  "ER_PERK_sensor": [
+    "EIF2AK3"
+  ],
+  "ER_PERK_downstream": [
+    "ATF3",
+    "ATF4",
+    "DDIT3",
+    "EIF2S1",
+    "PPP1R15A"
+  ],
+  "ER_PERK_full_arm": [
+    "ATF3",
+    "ATF4",
+    "DDIT3",
+    "EIF2AK3",
+    "EIF2S1",
+    "PPP1R15A"
+  ],
+  "ER_ATF6_sensor": [
+    "ATF6",
+    "ATF6B"
+  ],
+  "ER_ATF6_activator": [
+    "MBTPS1",
+    "MBTPS2"
+  ],
+  "ER_ATF6_full_arm": [
+    "ATF6",
+    "ATF6B",
+    "MBTPS1",
+    "MBTPS2"
+  ],
+  "ER_lumen_chaperone": [
+    "CALR",
+    "CANX",
+    "ERP29",
+    "ERP44",
+    "HSP90B1",
+    "HSPA5",
+    "HYOU1",
+    "P4HB",
+    "PDIA3"
+  ],
+  "ER_cytosol_chaperone": [
+    "HSP90AA1",
+    "HSP90AB1",
+    "HSPA1A",
+    "HSPA1B",
+    "HSPA4",
+    "HSPA8"
+  ],
+  "ER_ERAD": [
+    "AMFR",
+    "DERL1",
+    "DERL2",
+    "DERL3",
+    "DNAJB9",
+    "EDEM1",
+    "EDEM2",
+    "EDEM3",
+    "HERPUD1",
+    "OS9",
+    "PLAA",
+    "SEL1L",
+    "SYVN1",
+    "UBE2D3",
+    "UBE2J1",
+    "UBE2J2"
+  ],
+  "ER_oxidative_folding": [
+    "ERO1A",
+    "ERO1B"
+  ],
+  "PI3K_catalytic": [
+    "PIK3CA",
+    "PIK3CB",
+    "PIK3CD",
+    "PIK3CG"
+  ],
+  "PI3K_regulatory": [
+    "PIK3R1",
+    "PIK3R2",
+    "PIK3R3",
+    "PIK3R5",
+    "PIK3R6"
+  ],
+  "AKT_family": [
+    "AKT1",
+    "AKT2",
+    "AKT3"
+  ],
+  "mTOR_complex": [
+    "AKT1S1",
+    "DEPTOR",
+    "MAPKAP1",
+    "MLST8",
+    "MTOR",
+    "RICTOR",
+    "RPTOR"
+  ],
+  "PTEN_PDK1": [
+    "PDPK1",
+    "PHLPP1",
+    "PHLPP2",
+    "PTEN"
+  ],
+  "GSK3": [
+    "GSK3A",
+    "GSK3B"
+  ],
+  "PI3K_downstream": [
+    "EIF4E",
+    "EIF4EBP1",
+    "RPS6",
+    "RPS6KB1"
+  ],
+  "MAPK_ERK_arm": [
+    "BRAF",
+    "MAP2K1",
+    "MAP2K2",
+    "MAPK1",
+    "MAPK3",
+    "RAF1"
+  ],
+  "MAPK_p38_arm": [
+    "MAP2K3",
+    "MAP2K6",
+    "MAPK11",
+    "MAPK12",
+    "MAPK13",
+    "MAPK14"
+  ],
+  "Sex_hormone_receptor": [
+    "AR",
+    "ESR1",
+    "ESR2",
+    "PGR"
+  ],
+  "Sex_hormone_synthesis": [
+    "CYP11A1",
+    "CYP17A1",
+    "CYP19A1",
+    "HSD17B1",
+    "HSD3B1",
+    "STAR"
+  ],
+  "Inflam_TNF_IL": [
+    "IL10",
+    "IL17A",
+    "IL18",
+    "IL1A",
+    "IL1B",
+    "IL6",
+    "TNF"
+  ],
+  "Inflam_NFKB": [
+    "NFKB1",
+    "NFKB2",
+    "RELA",
+    "RELB"
+  ],
+  "Inflam_TLR": [
+    "MYD88",
+    "TLR2",
+    "TLR4"
+  ],
+  "GnRH_kisspeptin": [
+    "DLK1",
+    "FSHR",
+    "GNRH1",
+    "GNRHR",
+    "KISS1",
+    "KISS1R",
+    "LHCGR",
+    "LIN28B",
+    "MKRN3"
+  ]
+}

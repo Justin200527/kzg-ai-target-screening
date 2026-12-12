@@ -1,0 +1,219 @@
+{
+  "ER_IRE1a": {
+    "theme": "ER/UPR",
+    "genes": [
+      "ERN1",
+      "ERN2",
+      "MAP3K5",
+      "MAPK10",
+      "MAPK8",
+      "MAPK9",
+      "TRAF2",
+      "XBP1"
+    ]
+  },
+  "ER_PERK_ATF6": {
+    "theme": "ER/UPR",
+    "genes": [
+      "ATF3",
+      "ATF4",
+      "ATF6",
+      "ATF6B",
+      "DDIT3",
+      "EIF2AK3",
+      "PPP1R15A"
+    ]
+  },
+  "ER_chaperone": {
+    "theme": "ER/UPR",
+    "genes": [
+      "CALR",
+      "CANX",
+      "DNAJB9",
+      "HERPUD1",
+      "HSP90B1",
+      "HSPA5",
+      "HYOU1",
+      "P4HB",
+      "PDIA3"
+    ]
+  },
+  "Inflam_NFKB": {
+    "theme": "Inflammation",
+    "genes": [
+      "CHUK",
+      "IKBKB",
+      "NFKB1",
+      "NFKB2",
+      "NFKBIA",
+      "RELA",
+      "RELB"
+    ]
+  },
+  "Inflam_cytokine_IL": {
+    "theme": "Inflammation",
+    "genes": [
+      "IL10",
+      "IL17A",
+      "IL18",
+      "IL1B",
+      "IL1R1",
+      "IL6",
+      "IL6R",
+      "TNF"
+    ]
+  },
+  "Inflam_leukocyte_adhesion": {
+    "theme": "Inflammation",
+    "genes": [
+      "ICAM1",
+      "ITGAL",
+      "ITGAM",
+      "ITGB2",
+      "SELE",
+      "SELL",
+      "SELP",
+      "VCAM1"
+    ]
+  },
+  "Inflam_chemokine": {
+    "theme": "Inflammation",
+    "genes": [
+      "CCL2",
+      "CCL5",
+      "CCR2",
+      "CCR5",
+      "CXCL10",
+      "CXCL8",
+      "CXCR4"
+    ]
+  },
+  "Inflam_TLR": {
+    "theme": "Inflammation",
+    "genes": [
+      "IRAK4",
+      "MYD88",
+      "TICAM1",
+      "TLR2",
+      "TLR4"
+    ]
+  },
+  "Metab_lipid_FA": {
+    "theme": "Metabolic",
+    "genes": [
+      "ACACA",
+      "ACOX1",
+      "ACSL1",
+      "CPT1A",
+      "FABP4",
+      "FASN",
+      "PPARA",
+      "PPARG",
+      "SCD"
+    ]
+  },
+  "Metab_steroid_chol": {
+    "theme": "Metabolic",
+    "genes": [
+      "CYP51A1",
+      "DHCR7",
+      "FDFT1",
+      "HMGCR",
+      "LSS",
+      "NR1H3",
+      "SOAT1",
+      "SQLE"
+    ]
+  },
+  "Metab_eicosanoid": {
+    "theme": "Metabolic",
+    "genes": [
+      "ALOX15",
+      "ALOX5",
+      "LTA4H",
+      "PLA2G4A",
+      "PTGES",
+      "PTGS1",
+      "PTGS2"
+    ]
+  },
+  "Metab_glucose": {
+    "theme": "Metabolic",
+    "genes": [
+      "G6PC",
+      "GCK",
+      "INSR",
+      "IRS1",
+      "PCK1",
+      "PDK4",
+      "SLC2A4"
+    ]
+  },
+  "Metab_bile_acid": {
+    "theme": "Metabolic",
+    "genes": [
+      "ABCB11",
+      "CYP7A1",
+      "CYP8B1",
+      "NR1H4",
+      "SLCO1B1"
+    ]
+  },
+  "Metab_xenobiotic_CYP": {
+    "theme": "Metabolic",
+    "genes": [
+      "CYP1A2",
+      "CYP2B6",
+      "CYP2C19",
+      "CYP2C9",
+      "CYP2D6",
+      "CYP2E1",
+      "CYP3A4"
+    ]
+  },
+  "Sex_receptor": {
+    "theme": "generic-ref",
+    "genes": [
+      "AR",
+      "ESR1",
+      "ESR2",
+      "PGR"
+    ]
+  },
+  "Sex_synthesis": {
+    "theme": "generic-ref",
+    "genes": [
+      "CYP11A1",
+      "CYP17A1",
+      "CYP19A1",
+      "HSD17B1",
+      "HSD3B1",
+      "SRD5A2",
+      "STAR"
+    ]
+  },
+  "PI3K_AKT": {
+    "theme": "generic-ref",
+    "genes": [
+      "AKT1",
+      "AKT2",
+      "GSK3B",
+      "MTOR",
+      "PIK3CA",
+      "PIK3CB",
+      "PTEN"
+    ]
+  },
+  "GnRH_kisspeptin": {
+    "theme": "generic-ref",
+    "genes": [
+      "FSHR",
+      "GNRH1",
+      "GNRHR",
+      "KISS1",
+      "KISS1R",
+      "LHCGR",
+      "MKRN3"
+    ]
+  }
+}
