@@ -1,3 +1,5 @@
+# Analysis and reference tables. Tested with Python 3.11 and PyTorch 2.11.0+cu128.
+# For src/encode.py, install requirements-encoding.txt in a separate environment.
 numpy==2.4.3
 scipy==1.17.1
 pandas==2.3.3

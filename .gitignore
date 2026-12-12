@@ -3,6 +3,7 @@
 !/src/
 !/run_ai.py
 !/requirements.txt
+!/requirements-encoding.txt
 !/src/analysis.py
 !/src/check_study.py
 !/src/chembl36.sql
