@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/src/
+!/run_ai.py
+!/requirements.txt
+!/src/analysis.py
+!/src/check_study.py
+!/src/chembl36.sql
+!/src/encode.py
+!/src/encoding_check.py
+!/src/library.py
+!/src/pathways.py
+!/src/prepare_sources.py
+!/src/reference_keys.py
